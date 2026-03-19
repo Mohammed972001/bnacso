@@ -1,0 +1,110 @@
+/* ============================================================
+   BANAEXO — Variables, Reset, Base, Utilities, Buttons
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap');
+
+/* ---- CSS Variables ---- */
+:root {
+  --orange: #ff6600;
+  --orange-light: #ff8533;
+  --dark: #1a0a2e;
+  --navy: #00235a;
+  --white: #ffffff;
+  --light: #f5f5f5;
+  --gray: #e8e8e8;
+  --text: #444444;
+  --text-light: #777777;
+  --radius: 8px;
+  --radius-lg: 16px;
+  --shadow: 0 4px 20px rgba(0,0,0,0.10);
+  --shadow-md: 0 8px 32px rgba(0,0,0,0.15);
+  --shadow-lg: 0 16px 48px rgba(0,0,0,0.20);
+  --transition: all 0.3s ease;
+  --font: 'Cairo', sans-serif;
+}
+
+/* ---- Reset & Base ---- */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: var(--font);
+  direction: rtl;
+  color: var(--text);
+  background: var(--white);
+  line-height: 1.7;
+  overflow-x: hidden;
+}
+a { text-decoration: none; color: inherit; transition: var(--transition); }
+img { max-width: 100%; height: auto; display: block; }
+ul { list-style: none; }
+button { font-family: var(--font); cursor: pointer; border: none; outline: none; }
+input, textarea, select { font-family: var(--font); outline: none; border: none; }
+
+/* ---- Utility Classes ---- */
+.container { max-width: 1280px; margin: 0 auto; padding: 0 24px; }
+.section-py { padding: 80px 0; }
+.section-py-sm { padding: 50px 0; }
+.text-center { text-align: center; }
+.text-orange { color: var(--orange); }
+.text-white { color: var(--white); }
+.bg-dark { background: var(--dark); }
+.bg-light { background: var(--light); }
+.bg-white { background: var(--white); }
+.d-flex { display: flex; }
+.align-center { align-items: center; }
+.justify-between { justify-content: space-between; }
+.justify-center { justify-content: center; }
+.gap-4 { gap: 16px; }
+.gap-8 { gap: 32px; }
+.fw-bold { font-weight: 700; }
+.fw-black { font-weight: 900; }
+
+.orange-tag {
+  display: inline-block;
+  background: var(--orange);
+  color: var(--white);
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 4px 16px;
+  border-radius: 20px;
+  margin-bottom: 12px;
+  letter-spacing: 0.5px;
+}
+
+.section-title {
+  font-size: 2.2rem;
+  font-weight: 900;
+  color: var(--dark);
+  line-height: 1.25;
+  margin-bottom: 16px;
+}
+.section-title span { color: var(--orange); }
+
+.section-desc {
+  font-size: 1rem;
+  color: var(--text-light);
+  max-width: 600px;
+  line-height: 1.8;
+}
+
+/* ---- Buttons ---- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 28px;
+  border-radius: 6px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  transition: var(--transition);
+  cursor: pointer;
+}
+.btn-orange { background: var(--orange); color: var(--white); }
+.btn-orange:hover { background: #e55500; transform: translateY(-2px); box-shadow: 0 8px 20px rgba(255,102,0,0.35); }
+.btn-dark { background: var(--dark); color: var(--orange); }
+.btn-dark:hover { background: #2d1550; }
+.btn-outline { background: transparent; color: var(--orange); border: 2px solid var(--orange); }
+.btn-outline:hover { background: var(--orange); color: var(--white); }
+.btn-white { background: var(--white); color: var(--dark); }
+.btn-white:hover { background: var(--gray); }

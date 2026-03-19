@@ -1,0 +1,181 @@
+/* ============================================================
+   BANAEXO — Hero Sections & Icon Nav Strip
+   ============================================================ */
+
+/* ============================================================
+   PAGE HERO (inner pages)
+   ============================================================ */
+.page-hero {
+  position: relative;
+  height: 420px;
+  padding-top: 140px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  overflow: hidden;
+}
+.page-hero-bg {
+  position: absolute;
+  inset: 0;
+  background-image: url('https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=1400&q=80');
+  background-size: cover;
+  background-position: center;
+}
+.page-hero-bg::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(26, 10, 46, 0.78);
+}
+.page-hero-content { position: relative; z-index: 1; }
+.page-hero-title {
+  font-size: 3rem;
+  font-weight: 900;
+  color: var(--white);
+  margin-bottom: 12px;
+}
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: rgba(255,255,255,0.75);
+  font-size: 0.9rem;
+}
+.breadcrumb a { color: var(--orange); }
+.breadcrumb-sep { color: rgba(255,255,255,0.5); }
+
+/* ============================================================
+   HOME HERO
+   ============================================================ */
+.hero {
+  position: relative;
+  background: #f5f3f0;
+  min-height: 580px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  padding-top: 160px; /* clears the absolute header overlay */
+}
+.hero-bg-overlay {
+  position: absolute;
+  inset: 0;
+  background-image: url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=1400&q=80');
+  background-size: cover;
+  background-position: center right;
+  opacity: 0.07;
+}
+.hero .container { position: relative; z-index: 1; width: 100%; }
+.hero-inner {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 40px;
+  padding: 30px 0 80px;
+}
+.hero-content { max-width: 580px; }
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--white);
+  border: 2px solid var(--orange);
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--orange);
+  margin-bottom: 20px;
+}
+.hero-title {
+  font-size: 2.8rem;
+  font-weight: 900;
+  color: var(--dark);
+  line-height: 1.2;
+  margin-bottom: 16px;
+}
+.hero-title span { color: var(--orange); }
+.hero-desc {
+  color: var(--text);
+  font-size: 1rem;
+  line-height: 1.8;
+  margin-bottom: 24px;
+  max-width: 500px;
+}
+.hero-checks {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px 24px;
+  margin-bottom: 28px;
+}
+.hero-check {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--dark);
+}
+.hero-check-icon {
+  width: 22px;
+  height: 22px;
+  background: var(--orange);
+  color: var(--white);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.65rem;
+  font-weight: 900;
+  flex-shrink: 0;
+}
+.hero-signature { display: flex; align-items: center; gap: 12px; margin-top: 8px; }
+.sig-avatar { width: 52px; height: 52px; border-radius: 50%; object-fit: cover; border: 3px solid var(--orange); }
+.sig-name { font-weight: 800; font-size: 1rem; color: var(--dark); }
+.sig-role { font-size: 0.8rem; color: var(--text-light); }
+.hero-image-wrap { position: relative; flex-shrink: 0; }
+.hero-worker-img { width: 340px; height: 480px; object-fit: cover; border-radius: var(--radius-lg); box-shadow: var(--shadow-md); }
+.hero-collage-img { max-width: 100%; height: auto; max-height: 550px; object-fit: contain; display: block; filter: drop-shadow(0 10px 30px rgba(0,0,0,0.1)); }
+.hero-experience-badge {
+  position: absolute;
+  bottom: -10px;
+  left: -20px;
+  background: var(--orange);
+  color: var(--white);
+  padding: 14px 20px;
+  border-radius: var(--radius);
+  text-align: center;
+  box-shadow: var(--shadow);
+}
+.hero-experience-badge .number { font-size: 2rem; font-weight: 900; display: block; line-height: 1; }
+.hero-experience-badge .label { font-size: 0.75rem; font-weight: 700; }
+
+/* ============================================================
+   ICON NAV STRIP
+   ============================================================ */
+.icon-nav-strip { background: var(--white); padding: 24px 0; }
+.icon-nav-inner { display: flex; justify-content: center; }
+.icon-nav-pill {
+  display: flex;
+  align-items: center;
+  background: var(--white);
+  border-radius: 50px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.12);
+  padding: 6px;
+  border: 1px solid var(--gray);
+}
+.icon-nav-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 12px 28px;
+  border-radius: 40px;
+  cursor: pointer;
+  transition: var(--transition);
+  color: var(--text-light);
+  font-size: 1.3rem;
+}
+.icon-nav-item:hover, .icon-nav-item.active { background: var(--orange); color: var(--white); }
+.icon-nav-item .nav-label { font-size: 0.7rem; font-weight: 700; }

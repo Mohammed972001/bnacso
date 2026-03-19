@@ -1,0 +1,66 @@
+/* ============================================================
+   BANAEXO — Responsive / Media Queries
+   ============================================================ */
+
+@media (max-width: 1024px) {
+  .hero-title { font-size: 2.2rem; }
+  .hero-worker-img { width: 280px; height: 380px; }
+  .dark-cta-inner { grid-template-columns: 1fr 1fr; gap: 28px; }
+  .cta-phone-block { grid-column: 1 / -1; }
+  .counter-inner { grid-template-columns: 1fr 1fr; }
+  .counter-worker-img { display: none; }
+  .awards-inner { gap: 32px; }
+  .footer-grid { grid-template-columns: 1fr 1fr; gap: 32px; }
+  .service-card { flex: 0 0 calc(33.333% - 16px); }
+  .about-grid { gap: 36px; }
+  .what-grid { gap: 36px; }
+}
+
+@media (max-width: 768px) {
+  .top-bar .container { flex-direction: column; gap: 6px; text-align: center; font-size: 0.78rem; }
+  .nav { display: none; }
+  .hamburger { display: flex; }
+  .btn-quote { display: none; }
+  .hero-inner { grid-template-columns: 1fr; text-align: center; }
+  .hero-image-wrap { display: none; }
+  .hero-checks { grid-template-columns: 1fr; }
+  .hero-signature { justify-content: center; }
+  .icon-nav-item { padding: 10px 16px; font-size: 1.1rem; }
+  .service-card { flex: 0 0 calc(50% - 12px); }
+  .dark-cta-inner { grid-template-columns: 1fr; }
+  .features-inner { grid-template-columns: 1fr; }
+  .portfolio-slide { flex: 0 0 100%; }
+  .project-card { grid-template-columns: 1fr; }
+  .project-card-img { height: 220px; order: -1; }
+  .team-grid { grid-template-columns: 1fr 1fr; }
+  .awards-inner { grid-template-columns: 1fr; }
+  .awards-img-circle { width: 220px; height: 220px; }
+  .counter-inner { grid-template-columns: 1fr; }
+  .about-grid { grid-template-columns: 1fr; }
+  .what-grid { grid-template-columns: 1fr; }
+  .stacked-imgs { height: 280px; }
+  .about-services-cards { grid-template-columns: 1fr; }
+  .blog-grid { grid-template-columns: 1fr; }
+  .portfolio-grid { grid-template-columns: repeat(2, 1fr); }
+  .portfolio-intro-grid { grid-template-columns: 1fr; }
+  .form-grid { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: 1fr; gap: 24px; }
+  .footer-contact-inner { flex-direction: column; align-items: flex-start; gap: 16px; }
+  .footer-newsletter { flex-wrap: wrap; }
+  .page-hero-title { font-size: 2rem; }
+  .section-title { font-size: 1.7rem; }
+  .cta-banner-title { font-size: 2rem; }
+  .cta-banner-sub2 { font-size: 1.5rem; }
+  .awards-year { font-size: 3.5rem; }
+}
+
+@media (max-width: 480px) {
+  .container { padding: 0 16px; }
+  .hero-title { font-size: 1.8rem; }
+  .team-grid { grid-template-columns: 1fr; }
+  .portfolio-grid { grid-template-columns: 1fr; }
+  .icon-nav-pill { flex-wrap: wrap; border-radius: 16px; justify-content: center; padding: 8px; }
+  .about-tabs { flex-wrap: wrap; }
+  .filter-tabs { gap: 6px; }
+  .job-form-card { padding: 24px 20px; }
+}

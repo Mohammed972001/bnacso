@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>التقديم للوظائف - بناكسو</title>
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/hero.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+<!-- ============================================================
+     HEADER OVERLAY WRAPPER
+     ============================================================ -->
+<div class="header-overlay-wrapper" id="site-header-wrapper">
+  <!-- LOGO COL -->
+  <div class="header-logo-col">
+    <a href="index.html" class="logo">
+      <div class="logo-icon"><i class="fa-solid fa-helmet-safety"></i></div>
+      <span class="logo-text">بناكسو</span>
+    </a>
+  </div>
+  
+  <!-- BARS COL -->
+  <div class="header-bars-col">
+    <!-- TOP INFO BAR -->
+    <div class="top-bar">
+      <div class="top-bar-item"><i class="fa-solid fa-bolt ti"></i><span>سنمر معك في جميع مراحل البناء</span></div>
+      <div class="top-bar-item"><i class="fa-solid fa-location-dot ti"></i><span>الرياض، المملكة العربية السعودية</span></div>
+      <div class="top-bar-item"><i class="fa-solid fa-envelope ti"></i><span>info@banaexo.sa</span></div>
+    </div>
+    <!-- HEADER -->
+    <header class="header" id="site-header"><div class="header-inner">
+  <nav class="nav">
+    <a href="index.html" class="nav-link">الرئيسية</a>
+    <a href="about.html" class="nav-link">الصفحات</a>
+    <a href="about.html" class="nav-link">خدماتنا</a>
+    <a href="about.html#blog" class="nav-link">المدونة</a>
+    <a href="portfolio.html" class="nav-link">المشاريع</a>
+    <a href="job-apply.html" class="nav-link active">تواصل معنا</a>
+  </nav>
+  <div class="header-actions">
+    <button class="header-icon-btn"><i class="fa-solid fa-magnifying-glass"></i></button>
+    <button class="header-icon-btn"><i class="fa-solid fa-cart-shopping"></i></button>
+    <button class="btn-quote">احصل على عرض سعر</button>
+    <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+  </div>
+  </div>
+  </header>
+  </div>
+</div>
+<!-- Mobile Nav -->
+<nav class="mobile-nav" id="mobile-nav">
+  <a href="index.html" class="nav-link">الرئيسية</a>
+  <a href="about.html" class="nav-link">من نحن</a>
+  <a href="portfolio.html" class="nav-link">المشاريع</a>
+  <a href="job-apply.html" class="nav-link active">تواصل معنا</a>
+</nav>
+<div class="page-hero">
+  <div class="page-hero-bg" style="background-image:url('https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=1400&q=80');"></div>
+  <div class="page-hero-content">
+    <h1 class="page-hero-title">التقديم للوظائف</h1>
+    <div class="breadcrumb">
+      <a href="index.html">الرئيسية</a>
+      <span class="breadcrumb-sep">&#8249;</span>
+      <span>التقديم للوظائف</span>
+    </div>
+  </div>
+</div>
+<section class="job-apply-section">
+  <div class="container">
+    <div class="job-form-wrap">
+      <div class="job-form-header">
+        <span class="orange-tag">تقدم الآن</span>
+        <h2 class="section-title">تقدم لهذه الوظيفة</h2>
+        <p class="job-form-desc">انضم إلى فريقنا المتميز من المهندسين والمقاولين، وكن جزءاً من مسيرة النجاح والتميز في عالم الإنشاءات والبناء.</p>
+      </div>
+      <form class="job-form-card" id="job-form">
+        <div class="form-grid">
+          <div class="form-group">
+            <label class="form-label" for="first-name">الاسم الأول</label>
+            <input type="text" id="first-name" class="form-input" placeholder="أدخل اسمك الأول" required />
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="last-name">الاسم الأخير</label>
+            <input type="text" id="last-name" class="form-input" placeholder="أدخل اسمك الأخير" required />
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="phone">رقم الهاتف</label>
+            <input type="tel" id="phone" class="form-input" placeholder="05X-XXX-XXXX" required />
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="city">المدينة</label>
+            <input type="text" id="city" class="form-input" placeholder="مثل: الرياض، جدة..." required />
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="email">البريد الإلكتروني</label>
+            <input type="email" id="email" class="form-input" placeholder="example@email.com" required />
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="position">المنصب الوظيفي</label>
+            <select id="position" class="form-select" required>
+              <option value="">اختر المنصب...</option>
+              <option value="civil">مهندس إنشاءات</option>
+              <option value="architect">مهندس معماري</option>
+              <option value="manager">مدير مشروع</option>
+              <option value="tech">فني</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="portfolio-url">رابط ملف الأعمال</label>
+            <input type="url" id="portfolio-url" class="form-input" placeholder="https://..." />
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="salary">الراتب المتوقع (ريال)</label>
+            <input type="number" id="salary" class="form-input" placeholder="مثل: 10000" />
+          </div>
+          <div class="form-group full">
+            <label class="form-label">رفع السيرة الذاتية</label>
+            <div class="form-file-wrap" id="file-wrap">
+              <div class="form-file-icon"><i class="fa-solid fa-cloud-arrow-up"></i></div>
+              <p class="form-file-text" id="file-text">اضغط هنا لرفع السيرة الذاتية (PDF, DOC)</p>
+              <input type="file" id="cv-file" class="form-file-input" accept=".pdf,.doc,.docx" />
+            </div>
+          </div>
+          <div class="form-group full">
+            <label class="form-label" for="cover-letter">رسالتك التقديمية</label>
+            <textarea id="cover-letter" class="form-textarea" placeholder="رسالتك التقديمية..." rows="5"></textarea>
+          </div>
+        </div>
+        <div class="form-submit-wrap">
+          <button type="submit" class="btn-submit">قدّم الآن <i class="fa-solid fa-paper-plane"></i></button>
+        </div>
+      </form>
+      <div class="form-success" id="form-success">
+        <div class="form-success-icon"><i class="fa-solid fa-circle-check"></i></div>
+        <h3 class="form-success-title">تم استلام طلبك بنجاح!</h3>
+        <p class="form-success-text">شكراً لتقديمك، سيتواصل معك فريقنا في أقرب وقت ممكن لمناقشة الخطوات التالية.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<footer class="footer">
+  <div class="footer-photos">
+    <img src="https://images.unsplash.com/photo-1541976590-713941681591?w=300&q=80" alt="" class="footer-photo" />
+    <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=300&q=80" alt="" class="footer-photo" />
+    <img src="https://images.unsplash.com/photo-1486325212027-8081e485255e?w=300&q=80" alt="" class="footer-photo" />
+    <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=300&q=80" alt="" class="footer-photo" />
+    <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=300&q=80" alt="" class="footer-photo" />
+  </div>
+  <div class="footer-contact-strip"><div class="container"><div class="footer-contact-inner">
+    <div class="footer-phone"><div class="footer-phone-icon"><i class="fa-solid fa-phone"></i></div><div><div class="footer-phone-label">اتصل بنا</div><div class="footer-phone-num">966-11-XXX-XXXX+</div></div></div>
+    <div class="footer-socials">
+      <div class="footer-social"><i class="fa-brands fa-facebook-f"></i></div>
+      <div class="footer-social"><i class="fa-brands fa-youtube"></i></div>
+      <div class="footer-social"><i class="fa-brands fa-linkedin-in"></i></div>
+      <div class="footer-social"><i class="fa-brands fa-skype"></i></div>
+    </div>
+    <div class="footer-newsletter">
+      <span class="footer-newsletter-label">انضم للنشرة البريدية</span>
+      <input type="email" class="footer-newsletter-input" placeholder="بريدك الإلكتروني..." />
+      <button class="footer-newsletter-btn">إرسال</button>
+    </div>
+  </div></div></div>
+  <div class="footer-main"><div class="container"><div class="footer-grid">
+    <div>
+      <div class="footer-logo"><div class="footer-logo-icon"><i class="fa-solid fa-helmet-safety"></i></div><span class="footer-logo-text">بناكسو</span></div>
+      <p class="footer-about-text">تحسين الكفاءة وتقديم تجربة أفضل للعملاء من خلال خدمات التكنولوجيا الحديثة في مجال الإنشاءات والبناء.</p>
+      <div class="footer-payments"><span class="payment-badge">Mastercard</span><span class="payment-badge">Stripe</span><span class="payment-badge">WooCommerce</span></div>
+    </div>
+    <div>
+      <h4 class="footer-col-title">الموارد</h4>
+      <div class="footer-links"><a href="about.html">من نحن</a><a href="job-apply.html">الوظائف</a><a href="job-apply.html">تواصل معنا</a><a href="#">الأسئلة الشائعة</a></div>
+    </div>
+    <div>
+      <h4 class="footer-col-title">الشركة</h4>
+      <div class="footer-links"><a href="index.html">الرئيسية</a><a href="job-apply.html">تواصل معنا</a><a href="portfolio.html">معرض الأعمال</a><a href="about.html">الخدمات</a></div>
+    </div>
+    <div>
+      <h4 class="footer-col-title">مركز المساعدة</h4>
+      <div class="footer-links"><a href="about.html">من نحن</a><a href="job-apply.html">الوظائف</a><a href="job-apply.html">تواصل معنا</a><a href="#">الأسئلة الشائعة</a></div>
+    </div>
+  </div></div></div>
+  <div class="footer-bottom"><div class="container"><p>&copy; جميع الحقوق محفوظة ٢٠٢٦ &mdash; بناكسو للإنشاءات والمقاولات</p></div></div>
+</footer>
+<script src="js/utils.js"></script>
+<script src="js/navigation.js"></script>
+<script src="js/animations.js"></script>
+<script src="js/forms.js"></script>
+<script src="js/misc.js"></script>
+</body>
+</html>
