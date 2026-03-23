@@ -8,8 +8,8 @@
    SERVICES SLIDER
    ============================================================ */
 .services-section { padding: 80px 0; background: var(--white); }
-.services-header { text-align: center; margin-bottom: 48px; }
-.slider-wrapper { position: relative; padding: 0 28px; }
+.services-header { text-align: center; margin-bottom: 18px; }
+.slider-wrapper { position: relative; padding: 30px 28px; }
 .slider-container { overflow: hidden; }
 .slider-track { display: flex; gap: 24px; transition: transform 0.4s ease; }
 .service-card {
@@ -142,9 +142,12 @@
 .portfolio-slider-inner { display: flex; align-items: center; gap: 16px; }
 .portfolio-slider-track-wrap { flex: 1; overflow: hidden; }
 .portfolio-slider-track { display: flex; gap: 20px; transition: transform 0.4s ease; }
-.portfolio-slide { flex: 0 0 calc(33.333% - 14px); border-radius: var(--radius-lg); overflow: hidden; }
-.portfolio-slide img { width: 100%; height: 240px; object-fit: cover; display: block; }
-.portfolio-slide-caption { background: rgba(26,10,46,0.85); padding: 14px 20px; color: var(--white); font-weight: 700; font-size: 1rem; text-align: center; }
+.portfolio-slide { flex: 0 0 calc(33.333% - 14px); border-radius: var(--radius-lg); overflow: hidden; position: relative; transition: all 0.4s ease; cursor: pointer; box-shadow: 0 4px 10px rgba(0,0,0,0.3); }
+.portfolio-slide:hover { transform: translateY(-8px); box-shadow: 0 15px 30px rgba(0,0,0,0.5); border-color: var(--orange); }
+.portfolio-slide img { width: 100%; height: 240px; object-fit: cover; display: block; transition: transform 0.6s ease; }
+.portfolio-slide:hover img { transform: scale(1.1); }
+.portfolio-slide-caption { background: rgba(26,10,46,0.85); padding: 14px 20px; color: var(--white); font-weight: 700; font-size: 1rem; text-align: center; position: relative; z-index: 2; transition: background 0.4s ease; }
+.portfolio-slide:hover .portfolio-slide-caption { background: var(--orange); }
 .port-slider-btn {
   width: 44px;
   height: 44px;
@@ -272,3 +275,23 @@
 .cta-banner-title { font-size: 3rem; font-weight: 900; color: var(--orange); margin-bottom: 0; }
 .cta-banner-sub2 { font-size: 2rem; font-weight: 900; color: var(--white); margin-bottom: 28px; }
 .cta-banner-content { display: flex; flex-direction: column; align-items: center; gap: 16px; }
+
+.cta-arrow-btn {
+  width: 44px;
+  height: 44px;
+  background: var(--orange);
+  color: var(--white);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+  cursor: pointer;
+  border: none;
+  box-shadow: var(--shadow);
+  transition: var(--transition);
+}
+.cta-arrow-btn:hover {
+  background: #e55500;
+  transform: scale(1.1);
+}
